@@ -1,0 +1,24 @@
+name: fc25-betting
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.13
+  - pip
+  - pip:
+      - pandas==2.2.2
+      - numpy==1.26.4
+      - scikit-learn==1.5.1
+      - ydata-profiling==4.8.3
+      - matplotlib==3.9.0
+      - pyarrow==16.1.0
+      - pydantic==2.8.2
+      - joblib==1.4.2
+      - typer==0.12.3
+      - rapidfuzz==3.9.7
+      - tabulate==0.9.0
+
+      - crewai==0.51.0
+      - langchain-core==0.3.12
+      - openai==1.40.6
+      - groq==0.9.0
+      - python-dotenv==1.0.1

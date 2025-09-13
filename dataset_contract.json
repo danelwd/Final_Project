@@ -1,0 +1,37 @@
+{
+  "name": "EA FC25 Betting Advisor unified dataset",
+  "version": "0.1.0",
+  "entities": {
+    "match": {
+      "primary_key": [
+        "match_id"
+      ],
+      "required_columns": [
+        "date",
+        "home_team",
+        "away_team",
+        "home_goals",
+        "away_goals",
+        "competition",
+        "season"
+      ]
+    },
+    "player": {
+      "primary_key": [
+        "player_id"
+      ],
+      "required_columns": [
+        "player_name",
+        "overall",
+        "club_name",
+        "league_name",
+        "nation"
+      ]
+    }
+  },
+  "quality_checks": {
+    "no_future_dates": true,
+    "team_names_non_null": true,
+    "goals_non_negative": true
+  }
+}
